@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -548,17 +548,6 @@
     <span class="md-ellipsis">
       
         Comparison
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#in-development" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        In Development
       
     </span>
   </a>
@@ -1666,17 +1655,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#in-development" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        In Development
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#quick-links" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1707,11 +1685,18 @@
   
 
 
+<div class="admonition danger">
+<p class="admonition-title">This Veltix is dead and no longer maintained</p>
+<p>This repository is frozen: no new features, no bug fixes, no security fixes, no support. Issues and pull
+requests are not answered. The project is being reworked into something that shares nothing with this
+codebase, so there is no upgrade path from it. Everything on this site documents the abandoned library
+and is kept for reference only.</p>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">Veltix does not encrypt anything</p>
 <p>Messages travel in plaintext over TCP: anyone on the network path can read or tamper with them.
-Built-in encryption (TLS) is planned for the end of 2026, possibly earlier. Until then, run Veltix
-over a trusted network (LAN, localhost) or tunnel it yourself (WireGuard, SSH, stunnel).</p>
+TLS was never implemented and never will be in this codebase. Run Veltix over a trusted network
+(LAN, localhost) or tunnel it yourself (WireGuard, SSH, stunnel).</p>
 </div>
 <h1 id="veltix">Veltix<a class="headerlink" href="#veltix" title="Permanent link">&para;</a></h1>
 <blockquote>
@@ -2018,17 +2003,6 @@ runtime dependencies.</p>
 <p>✓ Built-in &nbsp;&nbsp; ~ Possible but requires manual setup &nbsp;&nbsp; ✗ Not provided (you implement it yourself)</p>
 </blockquote>
 <hr />
-<h2 id="in-development">In Development<a class="headerlink" href="#in-development" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>Encryption (TLS)</strong> : native transport encryption, planned for the end of 2026, possibly earlier.
-  Until then, Veltix runs in plaintext; see the warning at the top of this page.</li>
-<li><strong>Handshake hardening</strong> : more robust handshake handling, from per-step timeouts to cleaner version
-  negotiation and failure recovery.</li>
-<li><strong>Performance optimization</strong> : the remaining hot-path overhead, now that framing/parse/compile run in
-  Rust.</li>
-</ul>
-<p>Experiment work lands on dedicated branches and only merges once fully validated.</p>
-<hr />
 <h2 id="quick-links">Quick links<a class="headerlink" href="#quick-links" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="getting-started/installation/">Installation</a></li>
@@ -2144,7 +2118,7 @@ runtime dependencies.</p>
       <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
