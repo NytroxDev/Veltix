@@ -1,5 +1,11 @@
 # AGENTS.md - Veltix
 
+> **This Veltix is dead and no longer maintained.** This repository is frozen: no new features, no bug
+> fixes, no security fixes, no support. Issues and pull requests are not answered. The project is being
+> reworked into something that shares nothing with this codebase, so there is no upgrade path from it.
+> The guidance below documents the abandoned library and is kept for reference only: do not follow it as
+> a roadmap, and do not treat any "planned" item in this repo as work in progress.
+
 Guidelines for AI coding agents working on the Veltix project.
 
 ## Project Overview
