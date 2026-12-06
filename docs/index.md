@@ -1,7 +1,13 @@
+!!! danger "This Veltix is dead and no longer maintained"
+    This repository is frozen: no new features, no bug fixes, no security fixes, no support. Issues and pull
+    requests are not answered. The project is being reworked into something that shares nothing with this
+    codebase, so there is no upgrade path from it. Everything on this site documents the abandoned library
+    and is kept for reference only.
+
 !!! warning "Veltix does not encrypt anything"
     Messages travel in plaintext over TCP: anyone on the network path can read or tamper with them.
-    Built-in encryption (TLS) is planned for the end of 2026, possibly earlier. Until then, run Veltix
-    over a trusted network (LAN, localhost) or tunnel it yourself (WireGuard, SSH, stunnel).
+    TLS was never implemented and never will be in this codebase. Run Veltix over a trusted network
+    (LAN, localhost) or tunnel it yourself (WireGuard, SSH, stunnel).
 
 # Veltix
 
@@ -182,19 +188,6 @@ Everything else? Veltix has you covered.
 | Content decoding       |   ✓    |    ✗     |     ✗     |    ✗    |
 
 > ✓ Built-in &nbsp;&nbsp; ~ Possible but requires manual setup &nbsp;&nbsp; ✗ Not provided (you implement it yourself)
-
----
-
-## In Development
-
-- **Encryption (TLS)** : native transport encryption, planned for the end of 2026, possibly earlier.
-  Until then, Veltix runs in plaintext; see the warning at the top of this page.
-- **Handshake hardening** : more robust handshake handling, from per-step timeouts to cleaner version
-  negotiation and failure recovery.
-- **Performance optimization** : the remaining hot-path overhead, now that framing/parse/compile run in
-  Rust.
-
-Experiment work lands on dedicated branches and only merges once fully validated.
 
 ---
 

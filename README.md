@@ -1,12 +1,21 @@
-> [!IMPORTANT]
-> **Development is paused for a few months.** I am building a very large update, and it will land as a single
-> milestone. Until then, expect little to no activity in this repository: no new features, only the occasional fix.
-> The issue tracker stays open and v3.3.0 remains the current stable release.
+> [!CAUTION]
+> # This Veltix is dead and no longer maintained
+>
+> **Do not start a new project on this library.** This repository is frozen: **no new features, no bug fixes, no
+> security fixes, no support**. Issues and pull requests are not going to be answered. If you want to use it anyway,
+> pin a version (`veltix==3.3.0`) and accept that it is abandoned code.
+>
+> Why: I am doing a **complete rework** that changes the very nature of the project. The name stays Veltix, but it
+> will share nothing with what you see here. The architecture, the API and the goals are being rethought from
+> scratch, so there is no upgrade path from this codebase and no point in waiting for one.
+>
+> Nothing is announced and there is no date. This README is kept for historical and reference purposes only:
+> everything below describes the abandoned library, not the next Veltix.
 
 > [!WARNING]
 > **Veltix does not encrypt anything.** Messages travel in plaintext over TCP: anyone on the network path can read
-> or tamper with them. Built-in encryption (TLS) is planned for the end of 2026, possibly earlier. Until then, run
-> Veltix over a trusted network (LAN, localhost) or tunnel it yourself (WireGuard, SSH, stunnel).
+> or tamper with them. TLS was never implemented and never will be in this codebase. Run it over a trusted network
+> (LAN, localhost) or tunnel it yourself (WireGuard, SSH, stunnel).
 
 # Veltix
 
@@ -40,7 +49,6 @@ reconnection so you can focus on your application logic.
 - [Performance](#performance)
 - [When NOT to use Veltix](#when-not-to-use-veltix)
 - [Comparison](#comparison)
-- [In Development](#in-development)
 - [Documentation](#documentation)
 - [Contributing](#contributing)
 - [License](#license)
@@ -341,21 +349,6 @@ Everything else? Veltix has you covered.
 | Content decoding       |   ✓   |    ✗    |    ✗     |   ✗    |
 
 > ✓ Built-in &nbsp;&nbsp; ~ Possible but requires manual setup &nbsp;&nbsp; ✗ Not provided (you implement it yourself)
-
----
-
-## In Development
-
-What is being worked on right now:
-
-- **Encryption (TLS)**: native transport encryption, planned for the end of 2026, possibly earlier. Until then Veltix
-  runs in plaintext (see the warning at the top).
-- **Handshake hardening**: more robust handshake handling, from per-step timeouts to cleaner version negotiation and
-  failure recovery.
-- **Performance optimization**: now that framing/parse/compile run in Rust, pushing the remaining hot-path overhead
-  further. See [PERFORMANCE.md](docs/performance.md).
-
-> Experimental work lands on dedicated branches and only merges once fully validated.
 
 ---
 
